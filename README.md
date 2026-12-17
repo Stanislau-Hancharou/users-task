@@ -6,7 +6,7 @@ You'll work in one file, `src/UsersPage.tsx`, for about 45 to 60 minutes. Talk u
 
 ## 1. Get it running
 
-You need Node.js 18 or newer.
+You need Node.js 20.19 or newer (22 or later recommended).
 
 ```bash
 git clone https://github.com/Stanislau-Hancharou/users-task.git
