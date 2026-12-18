@@ -1,6 +1,6 @@
 # Users list
 
-**Your task:** build a users page with search and pagination over the API below. The API is slow and not always reliable.
+**Your task:** build a users page with search and pagination over the API below. The pagination shows "Page X of Y" and the total number of users. The API is slow and not always reliable.
 
 You'll work in `src/UsersPage.tsx` for about 50 minutes. **Take the first 5 minutes to ask us anything about what to build.** Then talk us through your decisions as you go.
 
