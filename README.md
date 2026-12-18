@@ -1,6 +1,6 @@
 # Users list
 
-**Your task:** build a users page with search and pagination over the API below. The API is slow and not always reliable.
+**Your task:** build a users page with search and pagination over the API below. The pagination shows "Page X of Y" and the total number of users. The API is slow and not always reliable.
 
 You'll work in `src/UsersPage.tsx` for about 50 minutes. **Take the first 5 minutes to ask us anything about what to build.** Then talk us through your decisions as you go.
 
@@ -35,8 +35,16 @@ GET /api/users?query=<text>&page=<number>
 | `200` | `{ "data": [{ "id", "name", "email", "role" }], "page", "pageSize", "total", "totalPages" }` |
 | `500` | `{ "message": "Failed to load users" }` |
 
+How it behaves:
+
+- Each reply takes 200 to 1,500 ms.
+- About 15% of requests fail with `500` **on purpose**. That's the test API, not a bug in your code.
 - The types for both replies are in `src/api/types.ts`.
-- You can change the constants at the top of `mock-server/usersApi.ts` while you work. Don't change the rest of the server.
+
+To test, change the constants at the top of `mock-server/usersApi.ts`. Don't change the rest of the server.
+
+- `FAILURE_RATE = 1` makes every request fail, and `0` makes none fail.
+- A higher `MAX_DELAY_MS` makes slow replies easier to see.
 
 ## 3. Rules
 
